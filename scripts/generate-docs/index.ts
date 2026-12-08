@@ -49,7 +49,6 @@ const utilityOrder = [
   "ir",
   "deprecations",
   "rpc",
-  "policy",
   "events",
   "options",
   "strings",
